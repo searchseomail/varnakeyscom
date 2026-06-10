@@ -1,0 +1,466 @@
+
+    
+    <!DOCTYPE html>
+    <html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Форум - Главная страница</title>
+        <meta name="robots" content="index, follow">
+        <link rel="icon" href="https://varnakeys.com/forum/favicon.ico" type="image/x-icon">
+        <link rel="stylesheet" href="https://varnakeys.com/forum/css/styles.css">
+        <script>const BASE_URL = "https://varnakeys.com/forum";</script>
+        <script src="https://varnakeys.com/forum/js/search.js" defer></script>
+        <script src="https://varnakeys.com/forum/js/auth.js" defer></script>
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="header-container">
+                <a href="https://varnakeys.com/forum/" class="logo">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/></svg> VarnakeysForum
+                </a>
+                
+                <div class="search-wrapper">
+                    <input type="text" id="searchInput" placeholder="Поиск по темам..." autocomplete="off" class="search-input">
+                    <button class="search-btn"><svg class="icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></button>
+                    <div id="searchResults" class="search-results"></div>
+                </div>
+
+                <nav class="header-nav">
+                    <a href="/" class="nav-btn"><svg class="icon" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg> <span class="hidden-mobile">Главная</span></a>
+                    <button onclick="openLogin()" class="nav-btn"><svg class="icon" viewBox="0 0 24 24"><path d="M11 7L9.6 8.4l2.6 2.6H2v2h10.2l-2.6 2.6L11 17l5-5-5-5zm9 12h-8v2h8c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-8v2h8v14z"/></svg> <span class="hidden-mobile">Вход</span></button>
+                    <button onclick="openRegister()" class="btn-primary"><svg class="icon" viewBox="0 0 24 24"><path d="M15 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm-9-2V7H4v3H1v2h3v3h2v-3h3v-2H6zm9 4c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Регистрация</button>
+                </nav>
+            </div>
+        </header>
+
+        <div class="layout-container">
+            <main class="main-content">
+                
+    <h1 class="page-title">Последние обсуждения</h1>
+    <div class="post-list">
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/3872.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/pokupka-nedvizhimosti-v-rauda-stoit-li-vkladyvatsia-v-bolgarii-seichas.html">Покупка недвижимости в Рауда: стоит ли вкладываться в Болгарии сейчас?</a></h2>
+                <p class="post-desc">Планирую купить дом для дачи в Рауда, но рынок кажется мне очень запутанным. Я уже изучил несколько вариантов, но не понимаю, на что именно обращать внимание при проверке документов. Можете ли кто-то, кто уже покупал здесь, поделиться опытом? Меня особенно волнует вопрос с юридической чистотой сделки и налоговыми обязательствами. Стоит ли сейчас ждать падения цен или лучше брать объект прямо сейчас? Любые советы по выбору района или надежным агентам будут очень кстати.</p>
+                <div class="tags">
+                    <span class="tag">Болгария</span><span class="tag">Рауда</span><span class="tag">недвижимость</span><span class="tag">покупка</span><span class="tag">совет</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> GhostRider</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 03.01.2025 21:17</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 18 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/3.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/investitsii-v-bolgarskuiu-nedvizhimost-chto-realno-vygodno-seichas.html">Инвестиции в болгарскую недвижимость: что реально выгодно сейчас?</a></h2>
+                <p class="post-desc">Планирую крупную инвестицию и рассматриваю Болгарию как вариант. Много информации противоречивая: кто-то говорит о низких ценах, кто-то - о рисках с законодательством. Интересует мнение тех, кто уже покупал объекты в последние годы. Стоит ли сейчас покупать жилье для сдачи в аренду или лучше рассмотреть покупку земли под застройку? Какие районы сейчас самые перспективные для роста капитала? Буду благодарен за реальный опыт, без рекламных обещаний.</p>
+                <div class="tags">
+                    <span class="tag">Болгария</span><span class="tag">Недвижимость</span><span class="tag">Инвестиции</span><span class="tag">Купить жилье</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> John_C</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 03.01.2025 17:59</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 19 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/64.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/pokupka-kvartiry-v-varne-na-chto-obratit-vnimanie-krome-tseny.html">Покупка квартиры в Варне: на что обратить внимание, кроме цены?</a></h2>
+                <p class="post-desc">Планирую покупку недвижимости в Варне, и пока изучаю варианты, меня очень беспокоит юридическая сторона вопроса. Подскажите, пожалуйста, какие подводные камни могут встретиться при покупке от застройщика или у частного продавца? Кроме очевидных вопросов о цене и расположении, что еще критически важно учесть? Интересует опыт тех, кто уже покупал жилье в Болгарии. Были ли проблемы с документами или с инфраструктурой в конкретных районах?</p>
+                <div class="tags">
+                    <span class="tag">недвижимость</span><span class="tag">Варна</span><span class="tag">Болгария</span><span class="tag">покупка</span><span class="tag">советы</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> StormBreaker</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 03.01.2025 10:01</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 15 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/64.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/pokupka-kvartiry-v-varne-chto-uchest-krome-tseny.html">Покупка квартиры в Варне: что учесть, кроме цены?</a></h2>
+                <p class="post-desc">Привет всем! Планирую переезд в Болгарию и очень хочу купить небольшую квартиру в Варне. Я уже изучила рынок и нашла несколько вариантов, но очень переживаю, что упускаю какие-то важные детали. Подскажите, пожалуйста, какие подводные камни бывают при покупке недвижимости от застройщиков? Стоит ли проверять документы на землю и саму квартиру через нотариуса или достаточно довериться агенту? И какой район Варны лучше выбрать, если цель - комфортная жизнь, а не только близость к пляжу? Буду очень благодарна за реальный опыт!</p>
+                <div class="tags">
+                    <span class="tag">Варна</span><span class="tag">недвижимость</span><span class="tag">Болгария</span><span class="tag">покупка</span><span class="tag">советы</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> ThunderBolt</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 03.01.2025 09:44</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 14 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/18.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/pokupka-nedvizhimosti-v-nesebre-na-chto-obratit-vnimanie-novichku.html">Покупка недвижимости в Несебре: на что обратить внимание новичку?</a></h2>
+                <p class="post-desc">Привет всем! Планирую поездку в Несебр и всерьез рассматриваю покупку квартиры или дома. Я пока новичок в этом вопросе, поэтому очень нужна ваша помощь. Подскажите, пожалуйста, какие районы сейчас самые перспективные для инвестиций? И самое главное - как правильно проверить юридическую чистоту сделки? Боюсь нарваться на какие-то подводные камни, особенно с документацией. Буду очень благодарен за реальный опыт тех, кто уже покупал здесь жилье. Может, стоит смотреть не только на цену, но и на инфраструктуру в целом?</p>
+                <div class="tags">
+                    <span class="tag">Несебр</span><span class="tag">недвижимость</span><span class="tag">Болгария</span><span class="tag">инвестиции</span><span class="tag">покупка</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> AlphaWolf</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 03.01.2025 09:42</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 18 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/6.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/pomogite-sovetom-kuda-luchshe-vlozhit-dengi-za-nedvizhimost-v-burgase.html">Помогите советом: куда лучше вложить деньги за недвижимость в Бургасе?</a></h2>
+                <p class="post-desc">Планирую покупку квартиры в Бургасе в ближайшие полгода и пока очень запутался в вопросах. Я рассматриваю как варианты у моря, так и более тихие районы подальше от центра. Подскажите, пожалуйста, какие районы сейчас самые перспективные для инвестиций, учитывая рост цен? Также очень важно понимать, какие документы нужно проверить, чтобы избежать проблем с оформлением права собственности. Есть ли какие-то подводные камни при покупке от застройщика, или лучше искать готовые варианты? Буду благодарен за любой реальный опыт покупателей.</p>
+                <div class="tags">
+                    <span class="tag">Бургас</span><span class="tag">недвижимость</span><span class="tag">покупка</span><span class="tag">Болгария</span><span class="tag">инвестиции</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Dmitry_IT</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 03.01.2025 08:37</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 20 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/1.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/novichok-kak-vybrat-nadezhnuiu-nedvizhimost-v-dobriche-dlia-investitsii.html">Новичок: как выбрать надежную недвижимость в Добриче для инвестиций?</a></h2>
+                <p class="post-desc">Здравствуйте! Планирую покупку квартиры или дома в Добриче, Болгария, но я совершенно не разбираюсь в местном рынке. Подскажите, пожалуйста, на что мне обратить особое внимание при осмотре объекта? Меня интересует не только цена, но и юридическая чистота сделки, а также потенциал роста района. Стоит ли рассматривать покупку вблизи моря или лучше выбрать более тихий, но развивающийся район? Буду очень признателен за любой опыт тех, кто уже жил или инвестировал в Добриче.</p>
+                <div class="tags">
+                    <span class="tag">Добрич</span><span class="tag">недвижимость</span><span class="tag">Болгария</span><span class="tag">инвестиции</span><span class="tag">покупка</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> MasterMind</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 03.01.2025 07:12</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 20 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/1418.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/kak-izmenilis-tseny-na-kvartiry-v-bolgarii-v-2022-godu-nuzhen-svezhii-analiz.html">Как изменились цены на квартиры в Болгарии в 2022 году? Нужен свежий анализ!</a></h2>
+                <p class="post-desc">Планирую покупку недвижимости в Болгарии и очень запутался в вопросе ценообразования. Мне нужно понять, насколько сильно менялись цены в 2022 году по сравнению с 2021-м. Интересует не только общая статистика, но и разница между регионами - например, София и побережье Черного моря. Помогите, пожалуйста, подсветить, какие районы сейчас самые выгодные для покупки, учитывая текущую рыночную ситуацию. Буду благодарен за любой опыт или ссылки на свежие отчеты!</p>
+                <div class="tags">
+                    <span class="tag">недвижимость</span><span class="tag">Болгария</span><span class="tag">цены</span><span class="tag">покупка</span><span class="tag">рынок</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Wanderer</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 03.01.2025 05:43</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 17 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/1659.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/planiruiu-pokupku-nedvizhimosti-v-akheloi-chto-uchest-pered-sdelkoi.html">Планирую покупку недвижимости в Ахелой: что учесть перед сделкой?</a></h2>
+                <p class="post-desc">Здравствуйте всем! Я очень заинтересован в покупке дома или квартиры в Ахелой. Много информации в интернете, но мне сложно разобраться, где правда, а где просто реклама. Подскажите, пожалуйста, какие районы сейчас наиболее перспективные для инвестиций? И какой средний чек за квадратный метр, если брать готовые объекты? Особенно интересует вопрос с документацией и юридической чистотой сделки. Буду благодарен за любой опыт от тех, кто уже покупал или жил там. Спасибо!</p>
+                <div class="tags">
+                    <span class="tag">недвижимость</span><span class="tag">Ахелой</span><span class="tag">Болгария</span><span class="tag">покупка дома</span><span class="tag">инвестиции</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Doc_Brown</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 02.01.2025 18:53</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 11 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/28638.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/pomogite-otsenit-stoimost-kvartiry-v-novom-zhk-v-urgenche-kuda-smotret.html">Помогите оценить стоимость квартиры в новом ЖК в Ургенче, куда смотреть?</a></h2>
+                <p class="post-desc">Планирую покупку жилья в Ургенче, и меня немного пугает рынок. Я нашел несколько вариантов в новых ЖК, но не понимаю, как правильно оценить их реальную стоимость. Стоит ли ориентироваться только на цену за квадратный метр или важнее расположение относительно центра и инфраструктуры? Кто-нибудь покупал недавно и может дать совет, на какие районы лучше обратить внимание с точки зрения роста стоимости? Буду благодарен за любой опыт и рекомендации.</p>
+                <div class="tags">
+                    <span class="tag">недвижимость</span><span class="tag">ургенч</span><span class="tag">покупка жилья</span><span class="tag">ЖК</span><span class="tag">стоимость</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Raven_X</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 02.01.2025 17:49</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 13 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/1458.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/pomogite-vybrat-otel-5-v-bolgarii-luchshie-varianty-vse-vkliucheno.html">Помогите выбрать отель 5* в Болгарии: лучшие варианты 'все включено'?</a></h2>
+                <p class="post-desc">Планируем поездку в Болгарию на конец лета и очень хотим отдохнуть в формате 5 звезд все включено. Нас немного запутало количество предложений, и хотелось бы услышать реальный опыт от тех, кто уже был. Для нас важен не только уровень звездности, но и атмосфера, чтобы было куда сходить помимо пляжа. Идеально, если отель подойдет и для расслабления, и для семейного отдыха с детьми. Какие курорты или конкретные отели вы можете порекомендовать, чтобы не ошибиться с выбором?</p>
+                <div class="tags">
+                    <span class="tag">Болгария</span><span class="tag">Отели</span><span class="tag">5 звезд</span><span class="tag">Все включено</span><span class="tag">Отдых</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Johnny_S</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 02.01.2025 12:07</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 2 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/3061.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/grazhdanstvo-bolgarii-za-pokupku-kvartiry-realnost-ili-mif.html">Гражданство Болгарии за покупку квартиры: реальность или миф?</a></h2>
+                <p class="post-desc">Планирую переезд и рассматриваю вариант получения гражданства Болгарии через покупку недвижимости. Подскажите, пожалуйста, кто уже проходил этот путь? Какие сейчас актуальные требования и какие документы нужно подготовить? Очень переживаю, что законы постоянно меняются, и не хочу потратить деньги зря. Кроме того, хотелось бы узнать о реальных сроках процесса и какие подводные камни могут возникнуть на этапе оформления. Спасибо заранее за помощь и честный опыт!</p>
+                <div class="tags">
+                    <span class="tag">Болгария</span><span class="tag">гражданство</span><span class="tag">недвижимость</span><span class="tag">инвестиции</span><span class="tag">переезд</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> IcePhoenix</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 02.01.2025 07:48</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 19 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/2622.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/pomogite-vybrat-raion-dlia-zhizni-i-investitsii-na-iuge-bolgarii.html">Помогите выбрать район для жизни и инвестиций на юге Болгарии.</a></h2>
+                <p class="post-desc">Планирую переезд и покупку недвижимости на юге Болгарии, но просто теряюсь в потоке информации. Меня интересует, как найти баланс между туристическим потенциалом и спокойной жизнью. Говорят, что Софийское котлование и Золотые пески - отличные варианты, но я также слышала о более тихих, но развивающихся районах. Какой регион предлагает лучший потенциал для аренды и при этом имеет хорошую инфраструктуру для постоянного проживания? Бюджет средний, и я не хочу попасть в туристическую ловушку с переоцененными ценами. Буду очень признательна за реальный опыт тех, кто уже там живет.</p>
+                <div class="tags">
+                    <span class="tag">Болгария</span><span class="tag">Недвижимость</span><span class="tag">Юг</span><span class="tag">Инвестиции</span><span class="tag">Переезд</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> StormBreaker</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 02.01.2025 07:07</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 14 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/272.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/pokupka-nedvizhimosti-v-bolgarii-kakie-podvodnye-kamni-i-kak-ne-narvatsia-na-moshennikov.html">Покупка недвижимости в Болгарии: какие подводные камни и как не нарваться на мошенников?</a></h2>
+                <p class="post-desc">Планирую переезд и рассматриваю покупку квартиры в Болгарии. Много информации гуляет в сети, но очень мало реальных отзывов от тех, кто действительно купил там жилье через онлайн-площадки типа OLX. Мне очень страшно столкнуться с какой-нибудь схемой обмана или некачественными документами. Подскажите, пожалуйста, какие этапы проверки нужно пройти перед задатком? Стоит ли нанимать местного юриста и как правильно проверить продавца и сам объект? Буду очень благодарен за любой опыт!</p>
+                <div class="tags">
+                    <span class="tag">Болгария</span><span class="tag">Недвижимость</span><span class="tag">Покупка</span><span class="tag">OLX</span><span class="tag">Советы</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Elena_V</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 02.01.2025 04:41</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 10 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/3975.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/pokupka-nedvizhimosti-v-sviatom-vlase-na-chto-obratit-vnimanie-pri-vybore.html">Покупка недвижимости в Святом Власе: на что обратить внимание при выборе?</a></h2>
+                <p class="post-desc">Планирую поездку в Святой Влас и очень хочу приобрести там квартиру или дом. Вроде бы это популярный курортный район, но рынок недвижимости кажется мне довольно запутанным. Подскажите, пожалуйста, какие районы в городе самые перспективные для инвестиций? И главное - какие документы нужно проверить, чтобы покупка была абсолютно законной и без рисков? Интересует соотношение цены и качества, а также варианты с хорошим потенциалом роста в ближайшие годы. Буду очень благодарен за любой опыт и советы от местных или тех, кто уже покупал там жилье.</p>
+                <div class="tags">
+                    <span class="tag">Святой Влас</span><span class="tag">недвижимость</span><span class="tag">Болгария</span><span class="tag">покупка жилья</span><span class="tag">инвестиции</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Anna_Smart</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 02.01.2025 00:45</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 20 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/1668.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/pomogite-razobratsia-kak-luchshe-kupit-kvartiru-v-bolgarii-dlia-investitsii.html">Помогите разобраться: как лучше купить квартиру в Болгарии для инвестиций?</a></h2>
+                <p class="post-desc">Планирую переехать или, скорее, просто инвестировать в недвижимость Болгарии. Я нашел несколько вариантов в Софии и Варне, но совершенно не понимаю, на что обращать внимание при покупке. Стоит ли лучше брать квартиру в новом ЖК или рассмотреть более старый, но капитально отремонтированный объект? Какой район сейчас самый перспективный для роста стоимости? Очень прошу совета от тех, кто уже проходил через этот процесс, особенно по вопросам юридической чистоты сделки.</p>
+                <div class="tags">
+                    <span class="tag">Болгария</span><span class="tag">недвижимость</span><span class="tag">инвестиции</span><span class="tag">покупка</span><span class="tag">советы</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> V_Cyber</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 02.01.2025 00:40</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 20 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/3404.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/pomogite-otsenit-tseny-na-kvartiry-v-bansko-eto-investitsiia-ili-lovushka.html">Помогите оценить цены на квартиры в Банско - это инвестиция или ловушка?</a></h2>
+                <p class="post-desc">Планирую покупку недвижимости в Банско, но очень пугают расхождения в ценах, которые я вижу на разных сайтах. Мне важно понять, какие районы сейчас самые ликвидные и насколько сильно меняются цены в зависимости от года постройки. Я рассматриваю как для личного проживания, так и как инвестицию, поэтому прошу совета от тех, кто уже покупал или продавал там. Стоит ли сейчас вообще покупать, учитывая текущую экономическую ситуацию? Буду очень благодарен за реальный опыт!</p>
+                <div class="tags">
+                    <span class="tag">Банско</span><span class="tag">недвижимость</span><span class="tag">Болгария</span><span class="tag">цены</span><span class="tag">инвестиции</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> AquaMan</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 01.01.2025 18:00</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 12 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/28638.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/pokupka-nedvizhimosti-v-bolgarii-dlia-inostrantsa-kakie-podvodnye-kamni-nuzhno-znat.html">Покупка недвижимости в Болгарии для иностранца: какие подводные камни нужно знать?</a></h2>
+                <p class="post-desc">Планирую покупку квартиры в Болгарии, и мне очень важна информация от тех, кто уже проходил через этот процесс. Я на стадии выбора между разными регионами и типами сделок. Подскажите, пожалуйста, какие юридические нюансы самые критичные для нерезидента? Меня особенно интересует вопрос с оформлением документов и налогами. Стоит ли обращаться к местному юристу сразу или можно обойтись посредником? Буду благодарен за любой опыт, который поможет избежать ошибок.</p>
+                <div class="tags">
+                    <span class="tag">Болгария</span><span class="tag">недвижимость</span><span class="tag">иностранцы</span><span class="tag">покупка</span><span class="tag">юридические вопросы</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Raven_X</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 01.01.2025 15:36</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 16 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/31244.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/planiruiu-pokupku-v-solnechnom-beregu-chto-uchest-krome-tseny.html">Планирую покупку в Солнечном Берегу: что учесть, кроме цены?</a></h2>
+                <p class="post-desc">Привет всем! Я всерьез задумался о покупке квартиры или дома в Солнечном Берегу. Это будет инвестиция и место для отдыха. Подскажите, пожалуйста, на что еще стоит обратить внимание, кроме самого квадратного метра и общей стоимости? Меня интересует вопрос инфраструктуры, юридические нюансы сделок и, главное, потенциал роста стоимости в ближайшие 5-7 лет. Есть ли какие-то районы в Солнечном Берегу, которые сейчас считаются более перспективными для покупки? Буду очень благодарен за реальный опыт владельцев!</p>
+                <div class="tags">
+                    <span class="tag">Болгария</span><span class="tag">Недвижимость</span><span class="tag">Солнечный Берег</span><span class="tag">Инвестиции</span><span class="tag">Покупка</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Luna_Star</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 01.01.2025 12:13</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 13 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/28638.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/pomogite-vybrat-nedorogoi-dom-na-more-v-bolgarii-dlia-zhizni-posle-pensii.html">Помогите выбрать недорогой дом на море в Болгарии для жизни после пенсии!</a></h2>
+                <p class="post-desc">Здравствуйте! Мы с мужем планируем переезд в Болгарию на пенсию, и очень хотим жить у моря. Наш бюджет ограничен, поэтому и ищем варианты «недорого». Подскажите, пожалуйста, какие регионы сейчас самые оптимальные для покупки дома, который не требует капитального ремонта? Нам важно знать не только цену, но и вопросы с документами и инфраструктурой. Есть ли районы, где можно найти тихий уголок, но при этом быть недалеко от моря и от магазинов? Буду очень благодарна за любой опыт и советы от тех, кто уже там жил или покупал жилье.</p>
+                <div class="tags">
+                    <span class="tag">Болгария</span><span class="tag">дом</span><span class="tag">пенсия</span><span class="tag">покупка</span><span class="tag">море</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> SilverSurfer</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 01.01.2025 09:38</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 16 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/2452.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/pomogite-otsenit-tseny-na-kvartiru-v-varne-chto-realno-pokupat.html">Помогите оценить цены на квартиру в Варне: что реально покупать?</a></h2>
+                <p class="post-desc">Планирую покупку недвижимости в Варне и очень запутался в вопросе ценообразования. Я нашел объявления как в центре, так и в более отдаленных районах, и разница в ценах просто колоссальная. Подскажите, пожалуйста, на что сейчас стоит обратить внимание, чтобы не переплатить? Интересует соотношение цена-качество и какие районы сейчас самые ликвидные для инвестиций. Есть ли сейчас какие-то подводные камни в рынке, о которых я не знаю?</p>
+                <div class="tags">
+                    <span class="tag">Варна</span><span class="tag">недвижимость</span><span class="tag">цены</span><span class="tag">инвестиции</span><span class="tag">Болгария</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> MasterMind</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 01.01.2025 09:28</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 11 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="post-item">
+            <img src="https://varnakeys.com/forum/ava/1393.jpg" alt="Avatar" class="post-avatar">
+            <div class="post-info">
+                <h2 class="post-title"><a href="https://varnakeys.com/forum/posts/investitsii-v-nedvizhimost-bolgarii-stoit-li-pokupat-seichas-ili-podozhdat.html">Инвестиции в недвижимость Болгарии: стоит ли покупать сейчас или подождать?</a></h2>
+                <p class="post-desc">Здравствуйте всем! Планирую переезд и рассматриваю покупку квартиры в Софии или Варне. Много информации противоречивая: кто-то говорит о резком падении цен, а кто-то наоборот, что это идеальное время для входа. Подскажите, пожалуйста, как сейчас обстоят дела с ипотекой и какие районы наиболее перспективны для долгосрочной аренды? Есть ли какие-то риски, о которых я должен знать, прежде чем принимать решение?</p>
+                <div class="tags">
+                    <span class="tag">Bulgaria</span><span class="tag">недвижимость</span><span class="tag">инвестиции</span><span class="tag">покупка</span><span class="tag">София</span>
+                </div>
+                <div class="post-meta">
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> ZeroCool</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 01.01.2025 08:42</span>
+                    <span class="meta-item"><svg class="icon" viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg> 16 ответов</span>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+
+    
+    <div class="pagination">
+        
+        
+        <a href="https://varnakeys.com/forum/" class="page-link ">1</a>
+        
+        
+        <a href="https://varnakeys.com/forum/page_2.html" class="page-link ">2</a>
+        
+        
+        <a href="https://varnakeys.com/forum/page_3.html" class="page-link ">3</a>
+        
+        
+        <a href="https://varnakeys.com/forum/page_4.html" class="page-link ">4</a>
+        
+        
+        <a href="https://varnakeys.com/forum/page_5.html" class="page-link active">5</a>
+        
+    </div>
+    
+    
+            </main>
+            
+            <aside class="sidebar">
+                <div class="card">
+                    <h3 class="widget-title">Статистика форума</h3>
+                    <ul class="stat-list">
+                        <li><span>Темы:</span> <span>142</span></li>
+                        <li><span>Сообщения:</span> <span>2009</span></li>
+                        <li><span>Участники:</span> <span>289</span></li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 class="widget-title">Случайные темы</h3>
+                    <ul class="random-links">
+                        
+                        <li><a href="https://varnakeys.com/forum/posts/pokupka-kvartiry-v-sofii-kakie-raiony-luchshe-dlia-investitsii-i-zhizni.html"><svg class="icon" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg> Покупка квартиры в Софии: какие районы лучше для инвестиций и жизни?</a></li>
+                        
+                        <li><a href="https://varnakeys.com/forum/posts/gde-v-bolgarii-naiti-zhile-i-zemliu-po-samoi-nizkoi-tsene-nuzhen-sovet.html"><svg class="icon" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg> Где в Болгарии найти жилье и землю по самой низкой цене? Нужен совет!</a></li>
+                        
+                        <li><a href="https://varnakeys.com/forum/posts/pokupka-nedvizhimosti-v-bolgarii-kak-vybrat-nadezhnoe-agentstvo-krome-premier.html"><svg class="icon" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg> Покупка недвижимости в Болгарии: как выбрать надежное агентство, кроме Premier?</a></li>
+                        
+                        <li><a href="https://varnakeys.com/forum/posts/pokupka-kvartiry-v-nesebre-chto-uchest-novichku-i-kakie-raiony-luchshe-vybrat.html"><svg class="icon" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg> Покупка квартиры в Несебре: что учесть новичку и какие районы лучше выбрать?</a></li>
+                        
+                        <li><a href="https://varnakeys.com/forum/posts/planiruiu-pereezd-v-bolgariiu-kak-vybrat-dom-i-kakie-podvodnye-kamni-znat.html"><svg class="icon" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg> Планирую переезд в Болгарию: как выбрать дом и какие подводные камни знать?</a></li>
+                        
+                    </ul>
+                </div>
+            </aside>
+        </div>
+
+        <footer class="site-footer">
+            <div class="footer-container">
+                <div>
+                    <h4 class="footer-title"><svg class="icon" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/></svg> TechForum</h4>
+                    <p class="footer-text">&copy; 2026 Все права защищены.<br><a href="mailto:admin@bulgariaplot.com">admin@varnakeys.com</a></p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Правила форума</h4>
+                    <p class="footer-text">Спам, оскорбления и флуд строго запрещены.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Политика</h4>
+                    <p class="footer-text">Мы используем cookie-файлы для улучшения работы сайта</p>
+                </div>
+            </div>
+        </footer>
+    </body>
+    </html>
+    

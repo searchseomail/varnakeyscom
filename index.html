@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Недвижимость в Болгарии | Varna Keys - Продажа и аренда</title>
+    <meta name="description" content="Varna Keys - ваше надежное агентство. Недвижимость в Болгарии: покупка, продажа, аренда квартир и домов у моря.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://varnakeys.com/">
+    <link rel="icon" href="/favicon.ico" type="image/svg+xml">
+    <style>
+        :root {
+            --color-dark-orange: #af3800;
+            --color-orange: #fe621d;
+            --color-bright-orange: #fd5200;
+            --color-teal: #00cfc1;
+            --color-cyan: #00ffe7;
+            --text-color: #333;
+            --bg-color: #f9f9f9;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--color-dark-orange);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--color-cyan);
+            text-decoration: none;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+            margin: 0;
+            padding: 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: var(--color-cyan);
+        }
+        .hero {
+            background: linear-gradient(rgba(175, 56, 0, 0.8), rgba(254, 98, 29, 0.8)), url('https://picsum.photos/seed/varna/1920/1080') center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--color-cyan);
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--color-teal);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background-color: var(--color-cyan);
+            color: var(--color-dark-orange);
+        }
+        section {
+            padding: 60px 0;
+        }
+        h2 {
+            text-align: center;
+            color: var(--color-dark-orange);
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
+        .services-grid, .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .card-content {
+            padding: 20px;
+        }
+        .card-content h3 {
+            color: var(--color-bright-orange);
+            margin-top: 0;
+        }
+        .seo-text-block {
+            background-color: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin: 40px 0;
+            border-left: 5px solid var(--color-teal);
+        }
+        .seo-text-block h2 {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+        .reviews {
+            background-color: var(--color-dark-orange);
+            color: white;
+        }
+        .reviews h2 {
+            color: var(--color-cyan);
+        }
+        .review-card {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        footer {
+            background-color: #222;
+            color: #ccc;
+            padding: 40px 0 20px;
+            text-align: center;
+        }
+        footer a {
+            color: var(--color-teal);
+            text-decoration: none;
+        }
+        footer a:hover {
+            color: var(--color-cyan);
+        }
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateAgent",
+      "name": "Varna Keys",
+      "image": "https://varnakeys.com/favicon.ico",
+      "url": "https://varnakeys.com/",
+      "telephone": "+359888123456",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "бул. Княз Борис I",
+        "addressLocality": "Варна",
+        "postalCode": "9000",
+        "addressCountry": "BG"
+      },
+      "description": "Продажа и аренда недвижимости в Болгарии. Надежное агентство Varna Keys."
+    }
+    </script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+
+<header>
+    <div class="container header-content">
+        <a href="https://varnakeys.com/" class="logo">Varna Keys</a>
+        <nav>
+            <ul>
+                <li><a href="https://varnakeys.com/#services">Услуги</a></li>
+                <li><a href="https://varnakeys.com/#about">О нас</a></li>
+                <li><a href="https://varnakeys.com/#blog">Блог</a></li>
+                <li><a href="https://varnakeys.com/#contacts">Контакты</a></li>
+                <li><a href="https://varnakeys.com/forum/">Форум</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Ваш ключ к дому у моря</h1>
+        <p>Профессиональная помощь в поиске, покупке и аренде жилья на побережье Черного моря.</p>
+        <a href="https://varnakeys.com/#contacts" class="btn">Связаться с нами</a>
+    </div>
+</section>
+
+<section id="services" class="container">
+    <h2>Наши Услуги</h2>
+    <div class="services-grid">
+        <div class="card">
+            <img src="https://picsum.photos/seed/buy/600/400" alt="Покупка недвижимости">
+            <div class="card-content">
+                <h3>Покупка недвижимости</h3>
+                <p>Полное сопровождение сделки от подбора вариантов до получения нотариального акта. Мы проверяем юридическую чистоту объектов.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/rent/600/400" alt="Аренда жилья">
+            <div class="card-content">
+                <h3>Аренда жилья</h3>
+                <p>Долгосрочная и краткосрочная аренда апартаментов и вилл. Подберем идеальный вариант для вашего отдыха или постоянного проживания.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/invest/600/400" alt="Инвестиции">
+            <div class="card-content">
+                <h3>Инвестиционный консалтинг</h3>
+                <p>Анализ рынка, подбор высокодоходных объектов для сдачи в аренду или перепродажи. Помощь в управлении недвижимостью.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <div class="seo-text-block">
+        <h2>Почему стоит инвестировать в жилье на Балканах?</h2>
+        <p>В последние годы интерес к покупке жилья за рубежом значительно возрос. Одной из самых привлекательных стран для таких инвестиций является Болгария. Мягкий климат, прекрасные пляжи Черного моря, доступные цены и понятный менталитет делают эту страну идеальным выбором как для летнего отдыха, так и для постоянного проживания.</p>
+        <p>Если вас интересует Недвижимость в Болгарии (<a href="https://bulgarianresales.com/" style="color: var(--color-bright-orange); font-weight: bold;">https://bulgarianresales.com/</a>), важно понимать все нюансы местного рынка. Процесс покупки достаточно прозрачен для иностранных граждан, однако требует профессионального подхода. Наше агентство Varna Keys готово предложить вам полный спектр услуг: от первичной консультации до вручения ключей от вашего нового дома.</p>
+        <p>Многие задаются вопросом, насколько выгодно приобретать здесь жилье. Ответ однозначен: это отличная инвестиция. Цены на квартиры и дома стабильно растут, а туристический сезон обеспечивает высокий спрос на аренду. Кроме того, налоги на собственность здесь одни из самых низких в Европе. Выбирая апартаменты в Варне, Бургасе или на Солнечном Берегу, вы получаете не просто квадратные метры, а высокое качество жизни.</p>
+        <p>Качественная Недвижимость в Болгарии — это ваш личный курорт, доступный в любое время года. Мы тщательно проверяем каждый объект, чтобы гарантировать безопасность ваших вложений. Наши юристы сопровождают сделку на всех этапах, обеспечивая спокойствие и уверенность наших клиентов. Независимо от того, ищете ли вы уютную студию у моря или роскошную виллу в горах, мы найдем идеальный вариант, соответствующий вашим пожеланиям и бюджету.</p>
+        <p>Обращайтесь к профессионалам Varna Keys, и мы сделаем процесс приобретения зарубежной собственности легким, приятным и безопасным. Ваша мечта о домике у моря ближе, чем кажется!</p>
+    </div>
+</section>
+
+<section id="about" class="container">
+    <h2>О компании Varna Keys</h2>
+    <div style="display: flex; gap: 40px; align-items: center; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 300px;">
+            <img src="https://picsum.photos/seed/team/800/600" alt="Команда Varna Keys" style="width: 100%; border-radius: 8px;">
+        </div>
+        <div style="flex: 1; min-width: 300px;">
+            <p>Varna Keys — это команда опытных профессионалов, влюбленных в свою работу и в Болгарию. Мы работаем на рынке более 10 лет и знаем каждый уголок побережья.</p>
+            <p>Наша миссия — сделать процесс покупки или аренды максимально прозрачным и комфортным для каждого клиента. Мы ценим ваше время и деньги, поэтому предлагаем только проверенные объекты от надежных застройщиков и собственников.</p>
+            <ul style="list-style-type: square; padding-left: 20px; color: var(--color-dark-orange);">
+                <li><span style="color: var(--text-color);">Более 1000 успешных сделок</span></li>
+                <li><span style="color: var(--text-color);">Полная юридическая поддержка</span></li>
+                <li><span style="color: var(--text-color);">Индивидуальный подход к каждому клиенту</span></li>
+                <li><span style="color: var(--text-color);">Послепродажное обслуживание</span></li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="reviews">
+    <div class="container">
+        <h2>Отзывы наших клиентов</h2>
+        <div class="services-grid">
+            <div class="review-card">
+                <p>"Огромное спасибо команде Varna Keys за помощь в покупке квартиры в Варне! Все прошло быстро, четко и без лишних нервов. Рекомендую!"</p>
+                <strong>— Анна С., Москва</strong>
+            </div>
+            <div class="review-card">
+                <p>"Искали дом для переезда на ПМЖ. Ребята подобрали отличный вариант в пригороде, помогли с оформлением всех документов. Очень довольны сотрудничеством."</p>
+                <strong>— Михаил и Елена, Алматы</strong>
+            </div>
+            <div class="review-card">
+                <p>"Сдаю через них свои апартаменты на Солнечном Берегу. Всегда есть арендаторы, выплаты вовремя, за квартирой следят. Отличный сервис!"</p>
+                <strong>— Сергей В., Киев</strong>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="blog" class="container">
+    <h2>Наш Блог</h2>
+    <div class="blog-grid">
+        <div class="card">
+            <img src="https://picsum.photos/seed/blog1/600/400" alt="Как выбрать недвижимость в Варне">
+            <div class="card-content">
+                <h3><a href="https://varnakeys.com/post1.html" style="color: var(--color-bright-orange); text-decoration: none;">Как выбрать недвижимость в Варне</a></h3>
+                <p>Подробное руководство по выбору района, типа жилья и оценке инфраструктуры в морской столице.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/blog2/600/400" alt="Процесс покупки квартиры">
+            <div class="card-content">
+                <h3><a href="https://varnakeys.com/post2.html" style="color: var(--color-bright-orange); text-decoration: none;">Процесс покупки квартиры иностранцами</a></h3>
+                <p>Пошаговая инструкция: от открытия счета в банке до получения нотариального акта.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/blog3/600/400" alt="Топ 5 районов Варны">
+            <div class="card-content">
+                <h3><a href="https://varnakeys.com/post3.html" style="color: var(--color-bright-orange); text-decoration: none;">Топ 5 районов Варны для инвестиций</a></h3>
+                <p>Анализируем лучшие локации для покупки жилья с целью сдачи в аренду или перепродажи.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/blog4/600/400" alt="Налоги на недвижимость">
+            <div class="card-content">
+                <h3><a href="https://varnakeys.com/post4.html" style="color: var(--color-bright-orange); text-decoration: none;">Налоги на недвижимость в Болгарии</a></h3>
+                <p>Все, что нужно знать о ежегодных налогах, таксах поддержки и коммунальных платежах.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer id="contacts">
+    <div class="container">
+        <h2 style="color: var(--color-teal); margin-bottom: 20px;">Свяжитесь с нами</h2>
+        <p>Телефон: +359 88 812 3456</p>
+        <p>Email: info@varnakeys.com</p>
+        <p>Адрес: бул. Княз Борис I, Варна, Болгария</p>
+        <div style="margin-top: 30px; border-top: 1px solid #444; padding-top: 20px;">
+            <p>&copy; 2026 Varna Keys. Все права защищены.</p>
+        </div>
+    </div>
+</footer>
+
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
